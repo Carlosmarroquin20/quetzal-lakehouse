@@ -1,7 +1,7 @@
 # Images are pinned by tag and digest. A tag can be moved to point at a
 # different image; the digest cannot, so a build always starts from the
 # image that was reviewed. Dependabot updates both together.
-FROM python:3.13-slim@sha256:57b29a7c050c4e679e4bea572e14b3965cf4b5839de2da49d55e49ffc4024f39
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # uv installs exactly what uv.lock lists. Its version is pinned so the image
 # builds the same way every time.
